@@ -1,0 +1,8 @@
+{
+  "tests/test_e2e_pipeline.py::TestFollowUpQuestions::test_conversation_history_injected": true,
+  "tests/test_e2e_pipeline.py::TestSQLInjectionAttempts::test_injection_blocked_by_validator[SELECT load_file('/etc/passwd')]": true,
+  "tests/test_e2e_pipeline.py::TestSQLInjectionAttempts::test_injection_blocked_by_validator[SELECT sleep(5)]": true,
+  "tests/test_e2e_pipeline.py::TestSQLInjectionAttempts::test_injection_blocked_by_validator[SELECT benchmark(1000000, sha1('test'))]": true,
+  "tests/test_e2e_pipeline.py::TestBugFix1_ChatServiceSingleton::test_llm_agent_not_recreated_per_request": true,
+  "tests/test_e2e_pipeline.py::TestBugFix3_CacheDoesNotBakeInLatency::test_cache_hit_has_low_latency": true
+}
